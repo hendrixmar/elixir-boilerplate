@@ -85,7 +85,7 @@ defmodule ElixirBoilerplate.Mixfile do
       {:gettext, "~> 1.0", override: true},
 
       # Errors
-      {:sentry, "~> 10.10"},
+      {:sentry, "~> 12.0"},
 
       # Monitoring
       {:new_relic_agent, "~> 1.27"},
