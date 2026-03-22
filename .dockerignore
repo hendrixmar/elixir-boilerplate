@@ -1,0 +1,12 @@
+_build/
+.git/
+assets/node_modules/
+deps/
+test/
+priv/plts
+priv/static/assets/
+
+.*
+docker-compose.yml
+Makefile
+README.md

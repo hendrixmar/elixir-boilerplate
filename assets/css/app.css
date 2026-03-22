@@ -1,0 +1,63 @@
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    'Noto Sans',
+    'Liberation Sans',
+    sans-serif,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    'Noto Color Emoji';
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.home a {
+  display: block;
+  margin: 0 0 20px;
+}
+
+.home p {
+  margin: 0 0 20px;
+}
+
+.home p:last-child {
+  margin-bottom: 0;
+}
+
+.flash-messages {
+  display: flex;
+  position: fixed;
+  z-index: 1000;
+  top: 5px;
+  right: 5px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#flash-success {
+  padding: 10px;
+  border: 1px solid rgb(62, 146, 62);
+  background-color: #90d690;
+  color: #123c12;
+}
+
+#flash-error {
+  padding: 10px;
+  border: 1px solid rgb(144, 35, 35);
+  background-color: #d68d8d;
+  color: #3c1212;
+}
